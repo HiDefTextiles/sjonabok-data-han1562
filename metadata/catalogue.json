@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-han1562",
+  "source_url": "https://archive.org/details/modelbuchneuwall00unse",
+  "object": {
+    "code": "han1562",
+    "title": "Modelbüch neuw aller art Nehens uñ Stickens : jetzund wider mit vil Mödlen vnd Stahlen : allen Steinmetzen, Seidenstickern, vnnd Neterin sehr nützlich vnnd lustig zügericht",
+    "author": "",
+    "publisher": "Weygand Han",
+    "place": "Frankfurt am Main",
+    "year": 1562,
+    "first_edition": "",
+    "holder": "Getty Research Institute",
+    "accession": "",
+    "record_url": "https://archive.org/details/modelbuchneuwall00unse",
+    "rights": "Public-domain designs. Source scans linked only.",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 126 draft grids",
+    "work_group": "han-modelbuch",
+    "notes": "Lotz group 19. The lower title-page imprint on the Getty copy was inset from another publication and reads Hermann Gülfferich, 1550. The Archive catalogue assigns the edition from VD 16 and records 39 surviving leaves."
+  },
+  "overview": {
+    "archive_page_count": 84,
+    "eligible_design_pages": 47,
+    "archive_date_as_listed": "1562"
+  },
+  "references": [
+    {
+      "url": "https://archive.org/details/modelbuchneuwall00unse",
+      "description": [
+        "T.p. vignette depicts a lady and gentleman, with three women respectively spinning, weaving, and embroidering",
+        "Signatures: A-K⁴(-K4)",
+        "VD 16",
+        "Lower portion of t.p. with imprint has been inset in Library's copy from another publication. It reads: Gedruckt zu Franckfurdt am Mayn / durch Herman Gälfferichen. / Anno M.D.L. Imprint and uniform title taken from VD 16, which in additional calls for 42 leaves rather than the 39 present in this copy",
+        "Binding: limp vellum. Four slits at foredge for ties (wanting). Repairs at back foredge. New pastedowns over traces of old. Paper label at upper left corner of front pastedown with signature: W. Gattler",
+        "Library's copy has date 1550 written in purple pencil at lower right corner of t.p. Some details on A2-4 touched with brown color. D3r, G3v, H3v, H4v signed in brown ink by Johann Frid (the name in various forms). I1r has drawing in brown ink in right margin, a copy of the adjacent pattern of a deer hunt"
+      ]
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/modelbuchneuwall00unse",
+      "role": "exact source scan"
+    }
+  ]
+}
