@@ -1,6 +1,6 @@
 # Modelbüch neuw aller art Nehens uñ Stickens : jetzund wider mit vil Mödlen vnd Stahlen : allen Steinmetzen, Seidenstickern, vnnd Neterin sehr nützlich vnnd lustig zügericht (1562)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-han1562/) contains 126 draft grids from 47 pages. The first-pass report covers all 84 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-han1562/) contains 126 draft grids from 47 pages. The first-pass report covers all 84 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Lotz group 19. The lower title-page imprint on the Getty copy was inset from another publication and reads Hermann Gülfferich, 1550. The Archive catalogue assigns the edition from VD 16 and records 39 surviving leaves.
 
